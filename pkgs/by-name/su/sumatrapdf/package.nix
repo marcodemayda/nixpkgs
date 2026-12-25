@@ -11,11 +11,11 @@
   fontconfig,
   gdk-pixbuf,
   glib,
-  libX11,
-  libXcursor,
-  libXext,
-  libXi,
-  libXrandr,
+  libx11,
+  libxcursor,
+  libxext,
+  libxi,
+  libxrandr,
   openssl,
   pango,
 }:
@@ -33,6 +33,9 @@ stdenv.mkDerivation (finalAttrs: {
     inherit url hash;
   };
 
+  strictDeps = true;
+  __structuredAttrs = true;
+
   nativeBuildInputs = [
     autoPatchelfHook
   ];
@@ -45,11 +48,11 @@ stdenv.mkDerivation (finalAttrs: {
     fontconfig
     gdk-pixbuf
     glib
-    libX11
-    libXcursor
-    libXext
-    libXi
-    libXrandr
+    libx11
+    libxcursor
+    libxext
+    libxi
+    libxrandr
     openssl
     pango
   ];
